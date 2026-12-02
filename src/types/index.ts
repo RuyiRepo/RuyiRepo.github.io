@@ -78,7 +78,7 @@ export interface PypiJsonData {
 export interface NpmSoftwareItem {
   name: string
   version: string
-  arch: string
+  arch: string | string[]
   base: string
   patch: string
 }
