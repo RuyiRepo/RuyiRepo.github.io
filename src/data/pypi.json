@@ -1,5 +1,5 @@
 {
-  "updated_at": "1796092249",
+  "updated_at": "1796178654",
   "supportedSoftware": {
     "riscv64": [
       {
@@ -8515,6 +8515,16 @@
         "platform": "manylinux_2_38_riscv64"
       },
       {
+        "name": "html_to_markdown",
+        "version": [
+          "3.24.0"
+        ],
+        "abi": [
+          "abi3"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
         "name": "httpr",
         "version": [
           "0.6.0",
@@ -16380,7 +16390,8 @@
       {
         "name": "pyqwest",
         "version": [
-          "0.13.0"
+          "0.13.0",
+          "0.15.0"
         ],
         "abi": [
           "cp311",
@@ -16795,7 +16806,8 @@
         "version": [
           "0.14.0.0",
           "0.13.0.0",
-          "0.14.1.0"
+          "0.14.1.0",
+          "0.14.2.0"
         ],
         "abi": [
           "abi3"
