@@ -11,12 +11,15 @@ export interface Feedback {
   items: FeedbackItem[]
 }
 
-export interface PypiI18n {
+export interface ServiceTabI18n {
   repoAddressLabel: string
   usageExampleTitle: string
   supportedTitle: string
   updatedAtLabel: string
   emptyState: string
+}
+
+export interface PypiI18n extends ServiceTabI18n {
   columns: {
     package: string
     version: string
@@ -25,9 +28,20 @@ export interface PypiI18n {
   }
 }
 
+export interface NpmI18n extends ServiceTabI18n {
+  columns: {
+    package: string
+    version: string
+    platform: string
+    base: string
+    patch: string
+  }
+}
+
 export interface ServicesI18n {
   title: string
   pypi: PypiI18n
+  npm: NpmI18n
 }
 
 export interface I18nData {
@@ -59,4 +73,12 @@ export type SupportedSoftwareByArch = Record<string, SupportedSoftwareItem[]>
 export interface PypiJsonData {
   updated_at?: string
   supportedSoftware: SupportedSoftwareByArch
+}
+
+export interface NpmSoftwareItem {
+  name: string
+  version: string
+  arch: string
+  base: string
+  patch: string
 }

@@ -1,0 +1,205 @@
+---
+import type { ServiceTabI18n } from '@/types'
+
+interface Props {
+  i18n: ServiceTabI18n
+  lang: 'zh' | 'en'
+  architectures: readonly string[]
+  activeArchitecture: string
+  updatedAtValue?: string
+}
+
+const { i18n, lang, architectures, activeArchitecture, updatedAtValue } = Astro.props
+const architectureLabel = lang === 'zh' ? '软件包架构' : 'Package architecture'
+
+const parseUpdatedAt = (value?: string): Date | null => {
+  if (!value) return null
+
+  const trimmed = value.trim()
+  if (!trimmed) return null
+
+  if (/^\d+$/.test(trimmed)) {
+    const numericValue = Number(trimmed)
+    if (!Number.isFinite(numericValue)) return null
+    const ms = trimmed.length <= 10 ? numericValue * 1000 : numericValue
+    const dateFromTs = new Date(ms)
+    return Number.isNaN(dateFromTs.getTime()) ? null : dateFromTs
+  }
+
+  const dateFromText = new Date(trimmed)
+  return Number.isNaN(dateFromText.getTime()) ? null : dateFromText
+}
+
+const formatUpdatedAt = (value?: string): string => {
+  const date = parseUpdatedAt(value)
+  if (!date) return '-'
+  return new Intl.DateTimeFormat(lang === 'zh' ? 'zh-CN' : 'en-US', {
+    dateStyle: 'medium',
+    timeStyle: 'medium'
+  }).format(date)
+}
+
+const updatedAt = formatUpdatedAt(updatedAtValue)
+---
+
+<div class="tab-block" data-software-list>
+  <div class="supported-head">
+    <div>
+      <h3 class="supported-title">{i18n.supportedTitle}</h3>
+      <p class="updated-at"><strong>{i18n.updatedAtLabel}:</strong> {updatedAt}</p>
+    </div>
+    {architectures.length > 0 && (
+      <div class="arch-tabs" role="group" aria-label={architectureLabel}>
+        {architectures.map(arch => (
+          <button
+            type="button"
+            class:list={['arch-tab-btn', { active: arch === activeArchitecture }]}
+            data-arch-id={arch}
+            aria-pressed={arch === activeArchitecture}
+          >
+            {arch}
+          </button>
+        ))}
+      </div>
+    )}
+  </div>
+
+  <div class="software-card">
+    <slot />
+  </div>
+</div>
+
+<script>
+  for (const list of document.querySelectorAll('[data-software-list]')) {
+    const buttons = list.querySelectorAll<HTMLButtonElement>('[data-arch-id]')
+    const panels = list.querySelectorAll<HTMLElement>('[data-arch-panel-id]')
+
+    for (const button of buttons) {
+      button.addEventListener('click', () => {
+        for (const panel of panels) {
+          panel.hidden = panel.dataset.archPanelId !== button.dataset.archId
+        }
+        for (const item of buttons) {
+          const selected = item === button
+          item.classList.toggle('active', selected)
+          item.setAttribute('aria-pressed', String(selected))
+        }
+      })
+    }
+  }
+</script>
+
+<style>
+  .tab-block {
+    margin-bottom: 24px;
+  }
+
+  .supported-head {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 8px;
+  }
+
+  .supported-title {
+    margin: 0 0 4px;
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--text);
+  }
+
+  .updated-at {
+    margin: 0;
+    color: var(--muted);
+    font-size: 13px;
+  }
+
+  .software-card {
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    background: #fff;
+    overflow-x: auto;
+  }
+
+  .arch-tabs {
+    display: flex;
+    align-items: center;
+    background: #f8fafc;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    overflow: hidden;
+  }
+
+  .arch-tab-btn {
+    border: none;
+    border-right: 1px solid #e5e7eb;
+    background: transparent;
+    color: #374151;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 8px 20px;
+    cursor: pointer;
+    line-height: 1.2;
+  }
+
+  .arch-tab-btn:last-child {
+    border-right: none;
+  }
+
+  .arch-tab-btn.active {
+    background: #2563eb;
+    color: #fff;
+  }
+
+  .software-card :global(.software-table) {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+  }
+
+  .software-card :global(.software-table th),
+  .software-card :global(.software-table td) {
+    padding: 9px 12px;
+    text-align: left;
+    border-bottom: 1px solid #e5e7eb;
+    vertical-align: top;
+  }
+
+  .software-card :global(.software-table thead th) {
+    background: #f3f4f6;
+    font-weight: 700;
+    color: #111827;
+    border-bottom: 1px solid #e5e7eb;
+  }
+
+  .software-card :global(.software-table tbody tr:last-child td) {
+    border-bottom: none;
+  }
+
+  .software-card :global(.empty-state) {
+    margin: 12px;
+    padding: 16px;
+    border: 1px dashed var(--border);
+    border-radius: 12px;
+    color: var(--muted);
+    font-size: 14px;
+  }
+
+  @media (max-width: 920px) {
+    .supported-head {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+
+    .arch-tabs {
+      width: 100%;
+      overflow-x: auto;
+    }
+
+    .arch-tab-btn {
+      flex: 1 0 auto;
+      min-width: 96px;
+    }
+  }
+</style>

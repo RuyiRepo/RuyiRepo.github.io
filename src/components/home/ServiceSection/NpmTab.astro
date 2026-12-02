@@ -1,18 +1,77 @@
 ---
+import type { NpmI18n, NpmSoftwareItem } from '@/types'
+import npmJson from '@/data/npm.json'
+import ServiceRepository from './ServiceRepository.astro'
+import SupportedSoftware from './SupportedSoftware.astro'
+
 interface Props {
+  i18n: NpmI18n
   lang: 'zh' | 'en'
 }
 
-const { lang } = Astro.props
+const { i18n, lang } = Astro.props
+const repoAddressUrl = 'https://ruyirepo.ruyicommunity.cn/npm'
+const usageExampleCode = `npm i rolldown@1.3.3 --registry=${repoAddressUrl}`
+const architectures = ['riscv64', 'noarch'] as const
+const activeArchitecture = architectures[0]
+const supportedSoftware: Record<(typeof architectures)[number], NpmSoftwareItem[]> = npmJson.supportedSoftware
 ---
 
-<p class="coming-soon">
-  {lang === 'zh' ? 'npm 支持即将推出' : 'npm support is coming soon'}
-</p>
+<ServiceRepository {i18n} {lang} {repoAddressUrl} {usageExampleCode} />
+<SupportedSoftware {i18n} {lang} {architectures} {activeArchitecture} updatedAtValue={npmJson.updated_at}>
+  {architectures.map(arch => {
+    const packages = supportedSoftware[arch]
+    return (
+      <div data-arch-panel-id={arch} hidden={arch !== activeArchitecture}>
+        {packages.length > 0 ? (
+          <table class="software-table">
+            <thead>
+              <tr>
+                <th scope="col">{i18n.columns.package}</th>
+                <th scope="col">{i18n.columns.version}</th>
+                <th scope="col">{i18n.columns.platform}</th>
+                <th scope="col">{i18n.columns.base}</th>
+                <th scope="col">{i18n.columns.patch}</th>
+              </tr>
+            </thead>
+            <tbody>
+              {packages.map(item => (
+                <tr>
+                  <td>{item.name}</td>
+                  <td>{item.version}</td>
+                  <td>{item.arch}</td>
+                  <td>
+                    <a href={item.base} aria-label={`${i18n.columns.base} · ${item.name} ${item.version}`}>
+                      {i18n.columns.base}
+                    </a>
+                  </td>
+                  <td>
+                    <a href={item.patch} aria-label={`${i18n.columns.patch} · ${item.name} ${item.version}`}>
+                      {i18n.columns.patch}
+                    </a>
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        ) : (
+          <p class="empty-state">{i18n.emptyState}</p>
+        )}
+      </div>
+    )
+  })}
+</SupportedSoftware>
 
 <style>
-  .coming-soon {
-    color: var(--muted);
-    margin: 0;
+  .software-table {
+    min-width: 390px;
+  }
+
+  .software-table td {
+    overflow-wrap: anywhere;
+  }
+
+  .software-table a {
+    color: #1d4ed8;
   }
 </style>

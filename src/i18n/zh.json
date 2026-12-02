@@ -34,6 +34,20 @@
         "abi": "ABI",
         "platform": "平台"
       }
+    },
+    "npm": {
+      "repoAddressLabel": "仓库地址",
+      "usageExampleTitle": "使用示例",
+      "supportedTitle": "已支持的软件",
+      "updatedAtLabel": "更新于",
+      "emptyState": "该架构暂无软件包。",
+      "columns": {
+        "package": "软件包",
+        "version": "版本",
+        "platform": "平台",
+        "base": "基线",
+        "patch": "补丁"
+      }
     }
   }
 }

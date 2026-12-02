@@ -2,7 +2,6 @@
 import type { ServicesI18n } from '@/types'
 import { baseUrl } from '@/lib/baseUrl'
 import PypiTab from './PypiTab.astro'
-import MavenTab from './MavenTab.astro'
 import NpmTab from './NpmTab.astro'
 
 interface Props {
@@ -13,25 +12,28 @@ interface Props {
 
 const { title, lang, serviceI18n } = Astro.props
 const assetBase = baseUrl()
+const copyError = lang === 'zh' ? '复制失败，请手动复制' : 'Copy failed. Please copy the text manually.'
 
 const tabs = [
-  { id: 'pypi', label: 'PyPI', disabled: false }
+  { id: 'pypi', label: 'PyPI' },
+  { id: 'npm', label: 'npm' }
 ] as const
-const activeTabId = 'pypi'
+const activeTabId = tabs[0].id
 ---
 
 <section class="section services">
-  <h2>{title}</h2>
+  <h2 id="services-title">{title}</h2>
 
-  <div class="tabs-nav" role="tablist">
+  <div class="tabs-nav" role="tablist" aria-labelledby="services-title">
     {tabs.map(tab => (
       <button
         class:list={['tab-btn', { active: tab.id === activeTabId }]}
         type="button"
         role="tab"
-        data-tab-id={tab.id}
-        disabled={tab.disabled}
+        id={`service-tab-${tab.id}`}
+        aria-controls={`service-panel-${tab.id}`}
         aria-selected={tab.id === activeTabId}
+        tabindex={tab.id === activeTabId ? 0 : -1}
       >
         {tab.label}
       </button>
@@ -42,18 +44,19 @@ const activeTabId = 'pypi'
     {tabs.map(tab => (
       <div
         class="tab-panel"
-        data-panel-id={tab.id}
+        role="tabpanel"
+        id={`service-panel-${tab.id}`}
+        aria-labelledby={`service-tab-${tab.id}`}
         hidden={tab.id !== activeTabId}
       >
         {tab.id === 'pypi' && <PypiTab i18n={serviceI18n.pypi} lang={lang} />}
-        {tab.id === 'maven' && <MavenTab lang={lang} />}
-        {tab.id === 'npm' && <NpmTab lang={lang} />}
+        {tab.id === 'npm' && <NpmTab i18n={serviceI18n.npm} lang={lang} />}
       </div>
     ))}
   </div>
 </section>
 
-<script define:vars={{ base: assetBase }}>
+<script define:vars={{ base: assetBase, copyError }}>
   /** 与 define:vars 同用时脚本会内联进 HTML，不能写 TS 语法，否则浏览器报语法错、整段不执行 */
   function copyToClipboard(text) {
     if (navigator.clipboard && window.isSecureContext) {
@@ -77,20 +80,40 @@ const activeTabId = 'pypi'
   }
 
   const nav = document.querySelector('.tabs-nav')
+  const serviceTabs = Array.from(nav?.querySelectorAll('.tab-btn') ?? [])
+
+  function selectServiceTab(tab) {
+    for (const button of serviceTabs) {
+      const selected = button === tab
+      button.classList.toggle('active', selected)
+      button.setAttribute('aria-selected', String(selected))
+      button.tabIndex = selected ? 0 : -1
+      document.getElementById(button.getAttribute('aria-controls')).hidden = !selected
+    }
+  }
+
   nav?.addEventListener('click', e => {
-    const btn = e.target && e.target.closest && e.target.closest('button.tab-btn[data-tab-id]')
-    if (!btn || btn.disabled) return
+    const tab = e.target.closest('.tab-btn')
+    if (tab) selectServiceTab(tab)
+  })
 
-    const tabId = btn.dataset.tabId
+  nav?.addEventListener('keydown', e => {
+    const currentIndex = serviceTabs.indexOf(e.target)
+    if (currentIndex < 0) return
 
-    nav.querySelectorAll('.tab-btn').forEach(b => {
-      b.classList.toggle('active', b === btn)
-      b.setAttribute('aria-selected', String(b === btn))
-    })
+    const lastIndex = serviceTabs.length - 1
+    const nextIndex = {
+      ArrowLeft: (currentIndex + lastIndex) % serviceTabs.length,
+      ArrowRight: (currentIndex + 1) % serviceTabs.length,
+      Home: 0,
+      End: lastIndex
+    }[e.key]
+    const nextTab = serviceTabs[nextIndex]
+    if (!nextTab) return
 
-    document.querySelectorAll('.tab-panel').forEach(panel => {
-      panel.hidden = panel.dataset.panelId !== tabId
-    })
+    e.preventDefault()
+    selectServiceTab(nextTab)
+    nextTab.focus()
   })
 
   document.addEventListener('click', async e => {
@@ -107,7 +130,7 @@ const activeTabId = 'pypi'
         setTimeout(() => { icon.src = base + 'icons/copy.svg' }, 1200)
       }
     } catch {
-      alert('复制失败，请手动复制')
+      alert(copyError)
     }
   })
 </script>
@@ -147,11 +170,6 @@ const activeTabId = 'pypi'
   .tab-btn.active {
     border-bottom-color: var(--text);
     color: var(--text);
-  }
-
-  .tab-btn:disabled {
-    opacity: 0.5;
-    cursor: not-allowed;
   }
 
   .tabs-panels {

@@ -34,6 +34,20 @@
         "abi": "ABI",
         "platform": "Platform"
       }
+    },
+    "npm": {
+      "repoAddressLabel": "Repository Address",
+      "usageExampleTitle": "Usage Example",
+      "supportedTitle": "Supported software",
+      "updatedAtLabel": "Updated at",
+      "emptyState": "No packages available for this architecture.",
+      "columns": {
+        "package": "Package",
+        "version": "Version",
+        "platform": "Platform",
+        "base": "Base",
+        "patch": "Patch"
+      }
     }
   }
 }
