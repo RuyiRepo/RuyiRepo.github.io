@@ -1,5 +1,5 @@
 {
-  "updated_at": "1796178654",
+  "updated_at": "1796265049",
   "supportedSoftware": {
     "riscv64": [
       {
@@ -515,6 +515,16 @@
         "platform": "manylinux_2_38_riscv64"
       },
       {
+        "name": "advent_of_code",
+        "version": [
+          "2025.6.0"
+        ],
+        "abi": [
+          "abi3"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
         "name": "aerospike",
         "version": [
           "19.2.1+0.ge8c804d.dirty"
@@ -612,6 +622,16 @@
           "cp312",
           "cp313",
           "cp314"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
+        "name": "ai_dynamo_runtime",
+        "version": [
+          "1.5.0"
+        ],
+        "abi": [
+          "abi3"
         ],
         "platform": "manylinux_2_38_riscv64"
       },
@@ -10072,6 +10092,17 @@
         "platform": "manylinux_2_38_riscv64"
       },
       {
+        "name": "libfwsi_python",
+        "version": [
+          "20260522"
+        ],
+        "abi": [
+          "cp313",
+          "cp314"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
         "name": "libipld",
         "version": [
           "3.4.1"
@@ -10235,6 +10266,34 @@
         "platform": "manylinux_2_38_riscv64"
       },
       {
+        "name": "lightsim2grid",
+        "version": [
+          "1.3.1"
+        ],
+        "abi": [
+          "cp310",
+          "cp311",
+          "cp312",
+          "cp313"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
+        "name": "lightsim2grid",
+        "version": [
+          "1.3.0",
+          "1.3.0.dev0"
+        ],
+        "abi": [
+          "cp310",
+          "cp311",
+          "cp312",
+          "cp313",
+          "cp314"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
         "name": "lilcom",
         "version": [
           "1.8.0",
@@ -10364,6 +10423,18 @@
           "cp311",
           "cp313",
           "cp314"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
+        "name": "llguidance",
+        "version": [
+          "1.9.1",
+          "1.9.0",
+          "1.8.0"
+        ],
+        "abi": [
+          "abi3"
         ],
         "platform": "manylinux_2_38_riscv64"
       },
@@ -10679,6 +10750,29 @@
         "platform": "manylinux_2_38_riscv64"
       },
       {
+        "name": "mahotas",
+        "version": [
+          "1.4.18"
+        ],
+        "abi": [
+          "cp312"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
+        "name": "mahotas",
+        "version": [
+          "1.4.17"
+        ],
+        "abi": [
+          "cp311",
+          "cp312",
+          "cp313",
+          "cp314"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
         "name": "mapbox_earcut",
         "version": [
           "1.0.3",
@@ -10710,6 +10804,29 @@
           "2.13.1",
           "2.13.0",
           "2.13.2"
+        ],
+        "abi": [
+          "abi3"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
+        "name": "marin_dupekit_native",
+        "version": [
+          "0.1.14.dev44059082845",
+          "0.1.13.dev41128635892",
+          "0.1.12.dev39325146809"
+        ],
+        "abi": [
+          "abi3"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
+        "name": "marin_iris_native",
+        "version": [
+          "0.1.15.dev39984932175",
+          "0.1.17.dev44059082845"
         ],
         "abi": [
           "abi3"
@@ -11031,6 +11148,18 @@
         "platform": "manylinux_2_38_riscv64"
       },
       {
+        "name": "mft",
+        "version": [
+          "0.10.1",
+          "0.9.0",
+          "0.10.0"
+        ],
+        "abi": [
+          "abi3"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
         "name": "mgrs",
         "version": [
           "1.7.0"
@@ -11074,6 +11203,18 @@
           "cp312",
           "cp313",
           "cp314"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
+        "name": "migrate_to_uv",
+        "version": [
+          "0.11.0",
+          "0.11.1",
+          "0.12.0"
+        ],
+        "abi": [
+          "none"
         ],
         "platform": "manylinux_2_38_riscv64"
       },
@@ -11422,6 +11563,41 @@
           "cp310",
           "cp311",
           "cp312",
+          "cp313",
+          "cp314"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
+        "name": "monotonic_alignment_search",
+        "version": [
+          "0.2.2"
+        ],
+        "abi": [
+          "cp311",
+          "cp312",
+          "cp314"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
+        "name": "monotonic_alignment_search",
+        "version": [
+          "0.2.0"
+        ],
+        "abi": [
+          "cp311",
+          "cp313"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
+        "name": "monotonic_alignment_search",
+        "version": [
+          "0.2.1"
+        ],
+        "abi": [
+          "cp311",
           "cp313",
           "cp314"
         ],
@@ -20789,6 +20965,17 @@
           "cp312",
           "cp313",
           "cp314"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
+        "name": "z3_solver",
+        "version": [
+          "5.4.1.0",
+          "5.3.3.0"
+        ],
+        "abi": [
+          "none"
         ],
         "platform": "manylinux_2_38_riscv64"
       },
