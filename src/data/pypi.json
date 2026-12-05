@@ -1,5 +1,5 @@
 {
-  "updated_at": "1796351451",
+  "updated_at": "1796437849",
   "supportedSoftware": {
     "riscv64": [
       {
@@ -3508,7 +3508,8 @@
         "name": "clang_tidy",
         "version": [
           "22.1.8",
-          "23.1.4"
+          "23.1.4",
+          "23.1.6"
         ],
         "abi": [
           "none"
@@ -3746,7 +3747,8 @@
         "version": [
           "0.22.0",
           "0.20.0",
-          "0.21.0"
+          "0.21.0",
+          "0.23.0"
         ],
         "abi": [
           "abi3"
@@ -10875,6 +10877,17 @@
         "platform": "manylinux_2_38_riscv64"
       },
       {
+        "name": "marisa_trie",
+        "version": [
+          "1.4.2"
+        ],
+        "abi": [
+          "cp312",
+          "cp314"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
         "name": "markdown_it_pyrs",
         "version": [
           "0.4.0"
@@ -13614,6 +13627,17 @@
         "platform": "manylinux_2_38_riscv64"
       },
       {
+        "name": "packingsolver",
+        "version": [
+          "0.1.1404",
+          "0.1.1405"
+        ],
+        "abi": [
+          "abi3"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
         "name": "pandas",
         "version": [
           "0+untagged.20.g2d43452"
@@ -13976,6 +14000,18 @@
         "platform": "manylinux_2_38_riscv64"
       },
       {
+        "name": "pgpq",
+        "version": [
+          "0.11.1",
+          "0.11.0",
+          "0.12.0"
+        ],
+        "abi": [
+          "abi3"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
         "name": "phonors",
         "version": [
           "0.6.0",
@@ -14141,6 +14177,27 @@
         "abi": [
           "cp313",
           "cp314"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
+        "name": "polars_lts_cpu",
+        "version": [
+          "1.33.1",
+          "1.34.0b1"
+        ],
+        "abi": [
+          "abi3"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
+        "name": "polars_runtime_32",
+        "version": [
+          "2.2.0"
+        ],
+        "abi": [
+          "abi3"
         ],
         "platform": "manylinux_2_38_riscv64"
       },
@@ -17557,6 +17614,18 @@
         "platform": "manylinux_2_38_riscv64"
       },
       {
+        "name": "pyuwsgi",
+        "version": [
+          "2.0.31"
+        ],
+        "abi": [
+          "cp311",
+          "cp313",
+          "cp314"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
         "name": "pyvex",
         "version": [
           "10.0.6",
@@ -17656,7 +17725,8 @@
       {
         "name": "pyxcp",
         "version": [
-          "0.30.2"
+          "0.30.2",
+          "0.30.6"
         ],
         "abi": [
           "cp311",
@@ -18174,6 +18244,18 @@
         ],
         "abi": [
           "cp311",
+          "cp312",
+          "cp313",
+          "cp314"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
+        "name": "rensa",
+        "version": [
+          "0.6.0"
+        ],
+        "abi": [
           "cp312",
           "cp313",
           "cp314"
@@ -18740,7 +18822,8 @@
       {
         "name": "scikit_learn",
         "version": [
-          "1.9.1"
+          "1.9.1",
+          "1.10.0rc1"
         ],
         "abi": [
           "cp312",
@@ -19993,6 +20076,18 @@
         "platform": "manylinux_2_38_riscv64"
       },
       {
+        "name": "tree_sitter",
+        "version": [
+          "0.27.0"
+        ],
+        "abi": [
+          "cp312",
+          "cp313",
+          "cp314"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
         "name": "tree_sitter_bash",
         "version": [
           "0.25.0",
@@ -20216,7 +20311,8 @@
           "0.0.1a26",
           "0.0.15",
           "0.0.7",
-          "0.0.113"
+          "0.0.113",
+          "1.0.0"
         ],
         "abi": [
           "none"
@@ -20409,7 +20505,8 @@
           "0.10.0",
           "0.13.0",
           "0.11.0",
-          "1.2.0"
+          "1.2.0",
+          "1.3.0"
         ],
         "abi": [
           "abi3"
