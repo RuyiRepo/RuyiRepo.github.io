@@ -1,5 +1,5 @@
 {
-  "updated_at": "1796437849",
+  "updated_at": "1796524249",
   "supportedSoftware": {
     "riscv64": [
       {
@@ -133,6 +133,18 @@
           "cp311",
           "cp312",
           "cp313",
+          "cp314"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
+        "name": "ProDy",
+        "version": [
+          "2.6.1"
+        ],
+        "abi": [
+          "cp311",
+          "cp312",
           "cp314"
         ],
         "platform": "manylinux_2_38_riscv64"
@@ -14194,10 +14206,56 @@
       {
         "name": "polars_runtime_32",
         "version": [
+          "2.2.0",
+          "2.0.0"
+        ],
+        "abi": [
+          "abi3"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
+        "name": "polars_runtime_64",
+        "version": [
+          "2.0.0",
           "2.2.0"
         ],
         "abi": [
           "abi3"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
+        "name": "polars_runtime_compat",
+        "version": [
+          "2.2.0",
+          "2.1.0",
+          "2.0.0"
+        ],
+        "abi": [
+          "abi3"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
+        "name": "polyagamma",
+        "version": [
+          "2.0.0"
+        ],
+        "abi": [
+          "cp314"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
+        "name": "polyagamma",
+        "version": [
+          "2.0.2"
+        ],
+        "abi": [
+          "cp312",
+          "cp313",
+          "cp314"
         ],
         "platform": "manylinux_2_38_riscv64"
       },
@@ -14274,6 +14332,31 @@
         ],
         "abi": [
           "cp312",
+          "cp314"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
+        "name": "potpourri3d",
+        "version": [
+          "1.3"
+        ],
+        "abi": [
+          "cp311",
+          "cp312",
+          "cp313"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
+        "name": "potpourri3d",
+        "version": [
+          "1.4.0"
+        ],
+        "abi": [
+          "cp311",
+          "cp312",
+          "cp313",
           "cp314"
         ],
         "platform": "manylinux_2_38_riscv64"
@@ -14776,6 +14859,31 @@
         "platform": "manylinux_2_38_riscv64"
       },
       {
+        "name": "py_arkworks_bls12381",
+        "version": [
+          "0.4.0",
+          "0.4.1"
+        ],
+        "abi": [
+          "cp311",
+          "cp312",
+          "cp313",
+          "cp314"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
+        "name": "py_arkworks_bls12381",
+        "version": [
+          "0.5.0"
+        ],
+        "abi": [
+          "cp311",
+          "cp313"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
         "name": "py_ballisticcalc_exts",
         "version": [
           "3.1.1",
@@ -14942,6 +15050,31 @@
           "0.2.4"
         ],
         "abi": [
+          "cp314"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
+        "name": "py_yaml12",
+        "version": [
+          "0.2.0",
+          "0.1.0",
+          "0.2.1"
+        ],
+        "abi": [
+          "abi3"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
+        "name": "pyaga8",
+        "version": [
+          "0.2.0"
+        ],
+        "abi": [
+          "cp311",
+          "cp312",
+          "cp313",
           "cp314"
         ],
         "platform": "manylinux_2_38_riscv64"
@@ -15916,6 +16049,30 @@
         "platform": "manylinux_2_38_riscv64"
       },
       {
+        "name": "pyjls",
+        "version": [
+          "0.19.1",
+          "0.19.2"
+        ],
+        "abi": [
+          "cp312",
+          "cp313",
+          "cp314"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
+        "name": "pyjls",
+        "version": [
+          "0.19.3"
+        ],
+        "abi": [
+          "cp312",
+          "cp314"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
         "name": "pyjnius",
         "version": [
           "1.7.0"
@@ -15935,6 +16092,30 @@
         ],
         "abi": [
           "cp311",
+          "cp314"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
+        "name": "pyjoulescope_driver",
+        "version": [
+          "2.5.8",
+          "2.5.7"
+        ],
+        "abi": [
+          "cp312",
+          "cp314"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
+        "name": "pyjoulescope_driver",
+        "version": [
+          "2.5.9"
+        ],
+        "abi": [
+          "cp312",
+          "cp313",
           "cp314"
         ],
         "platform": "manylinux_2_38_riscv64"
@@ -16002,6 +16183,32 @@
         "platform": "manylinux_2_38_riscv64"
       },
       {
+        "name": "pylhasa",
+        "version": [
+          "0.1.1"
+        ],
+        "abi": [
+          "cp310",
+          "cp312",
+          "cp314"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
+        "name": "pylhasa",
+        "version": [
+          "0.1.0"
+        ],
+        "abi": [
+          "cp310",
+          "cp311",
+          "cp312",
+          "cp313",
+          "cp314"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
         "name": "pylibjpeg_libjpeg",
         "version": [
           "2.5.0"
@@ -16048,6 +16255,41 @@
           "cp312",
           "cp313",
           "cp314"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
+        "name": "pylibjpeg_rle",
+        "version": [
+          "2.0.0"
+        ],
+        "abi": [
+          "cp311",
+          "cp312",
+          "cp313",
+          "cp314"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
+        "name": "pylibjpeg_rle",
+        "version": [
+          "2.2.0"
+        ],
+        "abi": [
+          "cp312"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
+        "name": "pylibjpeg_rle",
+        "version": [
+          "2.1.0"
+        ],
+        "abi": [
+          "cp311",
+          "cp312",
+          "cp313"
         ],
         "platform": "manylinux_2_38_riscv64"
       },
