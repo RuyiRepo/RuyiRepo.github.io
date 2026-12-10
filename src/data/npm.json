@@ -1,5 +1,5 @@
 {
-  "updated_at": "1796832064",
+  "updated_at": "1796924932",
   "supportedSoftware": {
     "riscv64": [
       {
@@ -11,6 +11,15 @@
         ],
         "base": "https://registry.npmjs.org/bufferutil/-/bufferutil-4.2.0.tgz",
         "patch": "https://raw.githubusercontent.com/RuyiRepo/npm-riscv64/main/packages/bufferutil/4.2.0/upstream/riscv64-prebuild.patch"
+      },
+      {
+        "name": "bun",
+        "version": "1.4.5",
+        "arch": [
+          "riscv64_glibc"
+        ],
+        "base": "https://registry.npmjs.org/bun/-/bun-1.4.5.tgz",
+        "patch": "-"
       },
       {
         "name": "rolldown",
