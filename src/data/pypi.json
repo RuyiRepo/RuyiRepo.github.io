@@ -1,5 +1,5 @@
 {
-  "updated_at": "1797129051",
+  "updated_at": "1797215449",
   "supportedSoftware": {
     "riscv64": [
       {
@@ -24247,6 +24247,18 @@
         ],
         "abi": [
           "cp312",
+          "cp313",
+          "cp314"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
+        "name": "zxing_cpp",
+        "version": [
+          "3.2.0.post1"
+        ],
+        "abi": [
+          "cp311",
           "cp313",
           "cp314"
         ],
