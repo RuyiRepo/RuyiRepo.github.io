@@ -1,5 +1,5 @@
 {
-  "updated_at": "1797273654",
+  "updated_at": "1797374659",
   "supportedSoftware": {
     "riscv64": [
       {
@@ -38,6 +38,16 @@
           "riscv64_glibc"
         ],
         "base": "https://registry.npmjs.org/bun/-/bun-1.4.5.tgz",
+        "patch": "-"
+      },
+      {
+        "name": "lightningcss",
+        "version": "1.33.0",
+        "arch": [
+          "riscv64_glibc",
+          "riscv64_musl"
+        ],
+        "base": "https://registry.npmjs.org/lightningcss/-/lightningcss-1.33.0.tgz",
         "patch": "-"
       },
       {
