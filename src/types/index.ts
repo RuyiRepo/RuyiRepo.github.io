@@ -36,6 +36,11 @@ export interface NpmI18n extends ServiceTabI18n {
     base: string
     patch: string
   }
+  incrementLabels: {
+    type: string
+    file: string
+    pr: string
+  }
 }
 
 export interface ServicesI18n {
@@ -80,5 +85,12 @@ export interface NpmSoftwareItem {
   version: string
   arch: string | string[]
   base: string
-  patch: string
+  patch?: string | null
+  increments?: NpmSoftwareIncrement[]
+}
+
+interface NpmSoftwareIncrement {
+  increment: string
+  patch: string | null
+  pr: string
 }

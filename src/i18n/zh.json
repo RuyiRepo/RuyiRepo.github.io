@@ -47,6 +47,11 @@
         "platform": "平台",
         "base": "基线",
         "patch": "补丁"
+      },
+      "incrementLabels": {
+        "type": "类型",
+        "file": "文件",
+        "pr": "反馈上游"
       }
     }
   }

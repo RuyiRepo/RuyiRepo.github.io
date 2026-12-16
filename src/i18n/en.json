@@ -47,6 +47,11 @@
         "platform": "Platform",
         "base": "Base",
         "patch": "Patch"
+      },
+      "incrementLabels": {
+        "type": "Type",
+        "file": "File",
+        "pr": "PR"
       }
     }
   }
