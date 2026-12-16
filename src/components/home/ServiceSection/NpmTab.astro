@@ -16,6 +16,11 @@ const architectures = ['riscv64', 'noarch'] as const
 const activeArchitecture = architectures[0]
 const supportedSoftware: Record<(typeof architectures)[number], NpmSoftwareItem[]> = npmJson.supportedSoftware
 
+function getPatchUrl(patch?: string | null): string | undefined {
+  const url = patch?.trim()
+  return url && url !== '-' ? url : undefined
+}
+
 function getLinkFilename(url: string): string {
   const filename = URL.parse(url)?.pathname.split('/').pop()
   if (!filename) return url
@@ -48,7 +53,8 @@ function getLinkFilename(url: string): string {
             <tbody>
               {packages.map(item => {
                 const baseFilename = getLinkFilename(item.base)
-                const patchFilename = getLinkFilename(item.patch)
+                const legacyPatch = item.increments === undefined ? getPatchUrl(item.patch) : undefined
+                const legacyPatchFilename = legacyPatch ? getLinkFilename(legacyPatch) : null
 
                 return (
                   <tr>
@@ -61,9 +67,39 @@ function getLinkFilename(url: string): string {
                       </a>
                     </td>
                     <td>
-                      <a href={item.patch} aria-label={`${patchFilename} (${i18n.columns.patch}, ${item.name} ${item.version})`}>
-                        {patchFilename}
-                      </a>
+                      {item.increments?.length ? (
+                        item.increments.map(({ increment, patch, pr }) => {
+                          const patchUrl = getPatchUrl(patch)
+                          const filename = patchUrl ? getLinkFilename(patchUrl) : null
+
+                          return (
+                            <ul class="patch-increment" role="list">
+                              <li>
+                                <span class="increment-label">{i18n.incrementLabels.type}</span>
+                                <span>{increment}</span>
+                              </li>
+                              <li>
+                                <span class="increment-label">{i18n.incrementLabels.file}</span>
+                                <span>
+                                  {patchUrl ? (
+                                    <a href={patchUrl} aria-label={`${filename} (${i18n.incrementLabels.file}, ${item.name} ${item.version})`}>
+                                      {filename}
+                                    </a>
+                                  ) : '-'}
+                                </span>
+                              </li>
+                              <li>
+                                <span class="increment-label">{i18n.incrementLabels.pr}</span>
+                                <span>{pr}</span>
+                              </li>
+                            </ul>
+                          )
+                        })
+                      ) : legacyPatch ? (
+                        <a href={legacyPatch} aria-label={`${legacyPatchFilename} (${i18n.columns.patch}, ${item.name} ${item.version})`}>
+                          {legacyPatchFilename}
+                        </a>
+                      ) : '-'}
                     </td>
                   </tr>
                 )
@@ -89,5 +125,33 @@ function getLinkFilename(url: string): string {
 
   .software-table a {
     color: #1d4ed8;
+  }
+
+  .patch-increment {
+    display: grid;
+    grid-template-columns: max-content minmax(0, 1fr);
+    gap: 4px 12px;
+    margin: 0;
+    padding: 0;
+    padding-inline-start: 10px;
+    border-inline-start: 1px solid #e1e4e8;
+    list-style: none;
+  }
+
+  .patch-increment li {
+    display: grid;
+    grid-column: 1 / -1;
+    grid-template-columns: max-content minmax(0, 1fr);
+    grid-template-columns: subgrid;
+    align-items: baseline;
+  }
+
+  .patch-increment + .patch-increment {
+    margin-top: 12px;
+  }
+
+  .increment-label {
+    color: var(--muted);
+    font-size: 12px;
   }
 </style>
