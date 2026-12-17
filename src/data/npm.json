@@ -1,5 +1,5 @@
 {
-  "updated_at": "1797388418",
+  "updated_at": "1797429619",
   "supportedSoftware": {
     "riscv64": [
       {
@@ -17,6 +17,33 @@
             "files": [
               "codex-cli/bin/codex.js",
               "codex-cli/scripts/build_npm_package.py"
+            ],
+            "pr": "none"
+          }
+        ]
+      },
+      {
+        "name": "@swc/core",
+        "version": "1.16.30",
+        "arch": [
+          "riscv64_glibc",
+          "riscv64_musl"
+        ],
+        "base": "https://registry.npmjs.org/@swc/core/-/core-1.16.30.tgz",
+        "increments": [
+          {
+            "increment": "upstream-patch",
+            "patch": "https://raw.githubusercontent.com/RuyiRepo/npm-riscv64/main/packages/@swc/core/1.16.30/upstream/0001-riscv64-target.patch",
+            "files": [
+              "packages/core/package.json"
+            ],
+            "pr": "none"
+          },
+          {
+            "increment": "wrapper-shim",
+            "patch": "https://raw.githubusercontent.com/RuyiRepo/npm-riscv64/main/packages/@swc/core/1.16.30/upstream/0002-wrapper-optional-dependency.patch",
+            "files": [
+              "package/package.json"
             ],
             "pr": "none"
           }
