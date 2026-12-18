@@ -1,5 +1,5 @@
 {
-  "updated_at": "1797499300",
+  "updated_at": "1797585259",
   "supportedSoftware": {
     "riscv64": [
       {
@@ -147,6 +147,43 @@
           {
             "increment": "wrapper-shim",
             "patch": "https://raw.githubusercontent.com/RuyiRepo/npm-riscv64/main/packages/lightningcss/1.33.0/upstream/0002-wrapper-optional-dependency.patch",
+            "files": [
+              "package/package.json"
+            ],
+            "pr": "none"
+          }
+        ]
+      },
+      {
+        "name": "next",
+        "version": "16.5.1",
+        "arch": [
+          "riscv64_glibc",
+          "riscv64_musl"
+        ],
+        "base": "https://registry.npmjs.org/next/-/next-16.5.1.tgz",
+        "increments": [
+          {
+            "increment": "upstream-patch",
+            "patch": "https://raw.githubusercontent.com/RuyiRepo/npm-riscv64/main/packages/next/16.5.1/upstream/0001-riscv64-target.patch",
+            "files": [
+              "packages/next-swc/package.json",
+              "packages/next/src/build/swc/index.ts"
+            ],
+            "pr": "none"
+          },
+          {
+            "increment": "wrapper-shim",
+            "patch": "https://raw.githubusercontent.com/RuyiRepo/npm-riscv64/main/packages/next/16.5.1/upstream/0002-loader-allow-list.patch",
+            "files": [
+              "package/dist/build/swc/index.js",
+              "package/dist/esm/build/swc/index.js"
+            ],
+            "pr": "none"
+          },
+          {
+            "increment": "wrapper-shim",
+            "patch": "https://raw.githubusercontent.com/RuyiRepo/npm-riscv64/main/packages/next/16.5.1/upstream/0003-wrapper-optional-dependency.patch",
             "files": [
               "package/package.json"
             ],
