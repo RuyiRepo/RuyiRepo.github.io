@@ -1,5 +1,5 @@
 {
-  "updated_at": "1797647451",
+  "updated_at": "1797733851",
   "supportedSoftware": {
     "riscv64": [
       {
@@ -995,7 +995,8 @@
       {
         "name": "anise",
         "version": [
-          "1.0.0b0"
+          "1.0.0b0",
+          "1.0.0rc0"
         ],
         "abi": [
           "cp312",
@@ -1269,6 +1270,18 @@
         "platform": "manylinux_2_38_riscv64"
       },
       {
+        "name": "apsw",
+        "version": [
+          "3.55.0.0"
+        ],
+        "abi": [
+          "cp312",
+          "cp313",
+          "cp314"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
         "name": "arc4",
         "version": [
           "0.5.0"
@@ -1511,7 +1524,8 @@
           "0.51.0",
           "0.51.1",
           "0.51.2",
-          "0.51.3"
+          "0.51.3",
+          "0.51.4"
         ],
         "abi": [
           "none"
@@ -1571,7 +1585,8 @@
       {
         "name": "ast_grep_py",
         "version": [
-          "0.51.3"
+          "0.51.3",
+          "0.51.4"
         ],
         "abi": [
           "cp313",
@@ -3611,7 +3626,8 @@
         "version": [
           "23.1.3",
           "23.1.2",
-          "23.1.5"
+          "23.1.5",
+          "23.1.8"
         ],
         "abi": [
           "none"
@@ -4912,6 +4928,20 @@
         "platform": "manylinux_2_38_riscv64"
       },
       {
+        "name": "cyscale",
+        "version": [
+          "0.8.1"
+        ],
+        "abi": [
+          "cp310",
+          "cp311",
+          "cp312",
+          "cp313",
+          "cp314"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
         "name": "cysignals",
         "version": [
           "1.13.0",
@@ -5205,7 +5235,8 @@
         "name": "datafusion",
         "version": [
           "54.1.0",
-          "55.0.0"
+          "55.0.0",
+          "56.0.0"
         ],
         "abi": [
           "abi3"
@@ -6784,7 +6815,8 @@
         "version": [
           "0.20.2",
           "0.20.1",
-          "0.21.0"
+          "0.21.0",
+          "0.22.0"
         ],
         "abi": [
           "abi3"
@@ -6945,6 +6977,18 @@
         "abi": [
           "cp311",
           "cp312",
+          "cp313",
+          "cp314"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
+        "name": "fastremap",
+        "version": [
+          "1.22.0"
+        ],
+        "abi": [
+          "cp311",
           "cp313",
           "cp314"
         ],
@@ -7807,7 +7851,8 @@
       {
         "name": "glcontext",
         "version": [
-          "3.2.0"
+          "3.2.0",
+          "3.3.0"
         ],
         "abi": [
           "cp310"
@@ -8999,7 +9044,8 @@
           "2.3.0",
           "2.3.0a1",
           "2.4.0",
-          "2.4.2"
+          "2.4.2",
+          "2.5.0"
         ],
         "abi": [
           "abi3"
@@ -18171,6 +18217,18 @@
         "platform": "manylinux_2_38_riscv64"
       },
       {
+        "name": "python_calamine",
+        "version": [
+          "0.11.0"
+        ],
+        "abi": [
+          "cp311",
+          "cp312",
+          "cp313"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
         "name": "python_crfsuite",
         "version": [
           "0.9.10",
@@ -21597,7 +21655,8 @@
       {
         "name": "sysv_ipc",
         "version": [
-          "1.0.1"
+          "1.0.1",
+          "1.1.0"
         ],
         "abi": [
           "cp310",
@@ -21605,17 +21664,6 @@
           "cp312",
           "cp313",
           "cp314"
-        ],
-        "platform": "manylinux_2_38_riscv64"
-      },
-      {
-        "name": "sysv_ipc",
-        "version": [
-          "1.1.0"
-        ],
-        "abi": [
-          "cp311",
-          "cp313"
         ],
         "platform": "manylinux_2_38_riscv64"
       },
@@ -21683,22 +21731,12 @@
         "name": "tapo",
         "version": [
           "0.12.1",
-          "0.13.0"
+          "0.13.0",
+          "0.12.2"
         ],
         "abi": [
           "cp311",
           "cp312",
-          "cp313",
-          "cp314"
-        ],
-        "platform": "manylinux_2_38_riscv64"
-      },
-      {
-        "name": "tapo",
-        "version": [
-          "0.12.2"
-        ],
-        "abi": [
           "cp313",
           "cp314"
         ],
@@ -21728,6 +21766,7 @@
         "abi": [
           "cp311",
           "cp312",
+          "cp313",
           "cp314"
         ],
         "platform": "manylinux_2_38_riscv64"
@@ -21748,7 +21787,9 @@
         "name": "teptris",
         "version": [
           "0.3.34.0",
-          "0.3.38.0"
+          "0.3.38.0",
+          "0.3.36.0",
+          "0.3.37.0"
         ],
         "abi": [
           "cp310",
@@ -21774,7 +21815,8 @@
         "name": "text2num",
         "version": [
           "3.0.1",
-          "3.1.0"
+          "3.1.0",
+          "3.0.2"
         ],
         "abi": [
           "cp311",
@@ -21806,6 +21848,7 @@
         ],
         "abi": [
           "cp311",
+          "cp312",
           "cp313"
         ],
         "platform": "manylinux_2_38_riscv64"
@@ -22041,10 +22084,25 @@
       {
         "name": "tinyobjloader",
         "version": [
-          "2.0.0"
+          "2.0.0",
+          "2.0.1"
         ],
         "abi": [
           "abi3"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
+        "name": "tinyobjloader",
+        "version": [
+          "2.0.0rc13"
+        ],
+        "abi": [
+          "cp310",
+          "cp311",
+          "cp312",
+          "cp313",
+          "cp314"
         ],
         "platform": "manylinux_2_38_riscv64"
       },
@@ -22082,17 +22140,7 @@
       {
         "name": "tokie",
         "version": [
-          "0.3.0"
-        ],
-        "abi": [
-          "cp312",
-          "cp313"
-        ],
-        "platform": "manylinux_2_38_riscv64"
-      },
-      {
-        "name": "tokie",
-        "version": [
+          "0.3.0",
           "0.2.0",
           "0.1.4"
         ],
@@ -22119,7 +22167,9 @@
       {
         "name": "tombi",
         "version": [
-          "1.12.0"
+          "1.12.0",
+          "1.11.4",
+          "1.12.1"
         ],
         "abi": [
           "none"
@@ -22285,12 +22335,12 @@
       {
         "name": "traits",
         "version": [
-          "7.1.0",
-          "7.3.0"
+          "7.1.0"
         ],
         "abi": [
           "cp310",
           "cp311",
+          "cp313",
           "cp314"
         ],
         "platform": "manylinux_2_38_riscv64"
@@ -22303,7 +22353,22 @@
         "abi": [
           "cp311",
           "cp312",
-          "cp313"
+          "cp313",
+          "cp314"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
+        "name": "traits",
+        "version": [
+          "7.3.0"
+        ],
+        "abi": [
+          "cp310",
+          "cp311",
+          "cp312",
+          "cp313",
+          "cp314"
         ],
         "platform": "manylinux_2_38_riscv64"
       },
@@ -22531,7 +22596,8 @@
           "1.24.0",
           "1.25.0",
           "1.25.2",
-          "1.28.0"
+          "1.28.0",
+          "2.2.0"
         ],
         "abi": [
           "abi3"
@@ -22541,7 +22607,8 @@
       {
         "name": "tree_sitter_lua",
         "version": [
-          "0.5.0"
+          "0.5.0",
+          "0.4.1"
         ],
         "abi": [
           "abi3"
@@ -22593,7 +22660,8 @@
       {
         "name": "tree_sitter_powershell",
         "version": [
-          "0.26.4"
+          "0.26.4",
+          "0.26.3"
         ],
         "abi": [
           "abi3"
@@ -22700,22 +22768,11 @@
       {
         "name": "treelite_runtime",
         "version": [
-          "3.9.1"
-        ],
-        "abi": [
-          "cp311",
-          "cp312",
-          "cp313",
-          "cp314"
-        ],
-        "platform": "manylinux_2_38_riscv64"
-      },
-      {
-        "name": "treelite_runtime",
-        "version": [
+          "3.9.1",
           "3.9.0"
         ],
         "abi": [
+          "cp311",
           "cp312",
           "cp313",
           "cp314"
@@ -22737,34 +22794,12 @@
       {
         "name": "trollimage",
         "version": [
-          "1.28.0"
-        ],
-        "abi": [
-          "cp311",
-          "cp312",
-          "cp313",
-          "cp314"
-        ],
-        "platform": "manylinux_2_38_riscv64"
-      },
-      {
-        "name": "trollimage",
-        "version": [
-          "1.29.0"
-        ],
-        "abi": [
-          "cp311",
-          "cp312",
-          "cp313"
-        ],
-        "platform": "manylinux_2_38_riscv64"
-      },
-      {
-        "name": "trollimage",
-        "version": [
+          "1.28.0",
+          "1.29.0",
           "1.27.0"
         ],
         "abi": [
+          "cp311",
           "cp312",
           "cp313",
           "cp314"
@@ -22787,7 +22822,19 @@
       {
         "name": "tsdownsample",
         "version": [
-          "0.1.5.1",
+          "0.1.5.1"
+        ],
+        "abi": [
+          "cp311",
+          "cp312",
+          "cp313",
+          "cp314"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
+        "name": "tsdownsample",
+        "version": [
           "0.1.4.1"
         ],
         "abi": [
@@ -22800,22 +22847,13 @@
       {
         "name": "tskit",
         "version": [
-          "1.0.2"
-        ],
-        "abi": [
-          "cp311",
-          "cp313"
-        ],
-        "platform": "manylinux_2_38_riscv64"
-      },
-      {
-        "name": "tskit",
-        "version": [
+          "1.0.2",
           "1.0.3"
         ],
         "abi": [
           "cp311",
           "cp312",
+          "cp313",
           "cp314"
         ],
         "platform": "manylinux_2_38_riscv64"
@@ -22827,6 +22865,7 @@
         ],
         "abi": [
           "cp312",
+          "cp313",
           "cp314"
         ],
         "platform": "manylinux_2_38_riscv64"
@@ -22877,7 +22916,8 @@
           "0.0.15",
           "0.0.7",
           "0.0.113",
-          "1.0.0"
+          "1.0.0",
+          "1.5.0"
         ],
         "abi": [
           "none"
@@ -22910,6 +22950,18 @@
         "platform": "manylinux_2_38_riscv64"
       },
       {
+        "name": "type_enforced",
+        "version": [
+          "2.14.0"
+        ],
+        "abi": [
+          "cp311",
+          "cp312",
+          "cp314"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
         "name": "typed_ast",
         "version": [
           "1.5.4",
@@ -22925,18 +22977,7 @@
         "name": "typeid_python",
         "version": [
           "0.3.10",
-          "0.3.9"
-        ],
-        "abi": [
-          "cp311",
-          "cp312",
-          "cp314"
-        ],
-        "platform": "manylinux_2_38_riscv64"
-      },
-      {
-        "name": "typeid_python",
-        "version": [
+          "0.3.9",
           "0.3.11"
         ],
         "abi": [
@@ -22978,7 +23019,8 @@
           "1.3.2",
           "1.3.1",
           "2.1.1",
-          "2.1.2"
+          "2.1.2",
+          "2.2.0"
         ],
         "abi": [
           "abi3"
@@ -23012,37 +23054,15 @@
       {
         "name": "ufal.udpipe",
         "version": [
-          "1.3.1.1"
-        ],
-        "abi": [
-          "cp310",
-          "cp311",
-          "cp312",
-          "cp313",
-          "cp314"
-        ],
-        "platform": "manylinux_2_38_riscv64"
-      },
-      {
-        "name": "ufal.udpipe",
-        "version": [
-          "1.4.0.1"
-        ],
-        "abi": [
-          "cp311",
-          "cp313",
-          "cp314"
-        ],
-        "platform": "manylinux_2_38_riscv64"
-      },
-      {
-        "name": "ufal.udpipe",
-        "version": [
+          "1.3.1.1",
+          "1.4.0.1",
           "1.3.0.1"
         ],
         "abi": [
           "cp310",
+          "cp311",
           "cp312",
+          "cp313",
           "cp314"
         ],
         "platform": "manylinux_2_38_riscv64"
@@ -23271,7 +23291,8 @@
       {
         "name": "uvloop",
         "version": [
-          "0.23.0"
+          "0.23.0",
+          "0.24.0"
         ],
         "abi": [
           "cp311",
@@ -23371,24 +23392,14 @@
         "name": "vowpalwabbit",
         "version": [
           "9.11.8",
-          "9.11.9"
-        ],
-        "abi": [
-          "cp311",
-          "cp313",
-          "cp314"
-        ],
-        "platform": "manylinux_2_38_riscv64"
-      },
-      {
-        "name": "vowpalwabbit",
-        "version": [
+          "9.11.9",
           "9.11.7"
         ],
         "abi": [
           "cp311",
           "cp312",
-          "cp313"
+          "cp313",
+          "cp314"
         ],
         "platform": "manylinux_2_38_riscv64"
       },
@@ -23562,17 +23573,7 @@
       {
         "name": "wntr",
         "version": [
-          "1.4.0"
-        ],
-        "abi": [
-          "cp313",
-          "cp314"
-        ],
-        "platform": "manylinux_2_38_riscv64"
-      },
-      {
-        "name": "wntr",
-        "version": [
+          "1.4.0",
           "1.5.0",
           "1.5.0rc1"
         ],
@@ -23718,25 +23719,15 @@
       {
         "name": "xatlas",
         "version": [
-          "0.0.10"
-        ],
-        "abi": [
-          "cp310",
-          "cp312",
-          "cp313",
-          "cp314"
-        ],
-        "platform": "manylinux_2_38_riscv64"
-      },
-      {
-        "name": "xatlas",
-        "version": [
+          "0.0.10",
           "0.0.11"
         ],
         "abi": [
+          "cp310",
           "cp311",
           "cp312",
-          "cp313"
+          "cp313",
+          "cp314"
         ],
         "platform": "manylinux_2_38_riscv64"
       },
@@ -24402,6 +24393,19 @@
           "cp310",
           "cp311",
           "cp312"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
+        "name": "zstandard",
+        "version": [
+          "0.26.0"
+        ],
+        "abi": [
+          "cp311",
+          "cp312",
+          "cp313",
+          "cp314"
         ],
         "platform": "manylinux_2_38_riscv64"
       },
