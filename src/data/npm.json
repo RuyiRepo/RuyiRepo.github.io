@@ -1,7 +1,25 @@
 {
-  "updated_at": "1797757460",
+  "updated_at": "1797849927",
   "supportedSoftware": {
     "riscv64": [
+      {
+        "name": "@ff-labs/fff-bun",
+        "version": "0.10.5",
+        "arch": [
+          "riscv64_glibc"
+        ],
+        "base": "https://registry.npmjs.org/@ff-labs/fff-bun/-/fff-bun-0.10.5.tgz",
+        "increments": []
+      },
+      {
+        "name": "@number0/iroh",
+        "version": "1.2.0",
+        "arch": [
+          "riscv64_glibc"
+        ],
+        "base": "https://registry.npmjs.org/@number0/iroh/-/iroh-1.2.0.tgz",
+        "increments": []
+      },
       {
         "name": "@openai/codex",
         "version": "0.174.0",
@@ -29,6 +47,54 @@
             "pr": "none"
           }
         ]
+      },
+      {
+        "name": "@opencode/cli",
+        "version": "2.6.3",
+        "arch": [
+          "riscv64_glibc"
+        ],
+        "base": "https://registry.npmjs.org/@opencode/cli/-/cli-2.6.3.tgz",
+        "increments": [
+          {
+            "increment": "upstream-patch",
+            "patch": "https://raw.githubusercontent.com/RuyiRepo/npm-riscv64/main/packages/opencode/2.6.3/upstream/0001-riscv64-target.patch",
+            "files": [
+              "packages/cli/script/build.ts",
+              "packages/cli/script/opencode-pty.ts",
+              "packages/core/src/ripgrep/release.ts",
+              "script/native-arch.ts"
+            ],
+            "pr": "none"
+          }
+        ]
+      },
+      {
+        "name": "@opencode/pty",
+        "version": "0.6.1",
+        "arch": [
+          "riscv64_glibc"
+        ],
+        "base": "https://registry.npmjs.org/@opencode/pty/-/pty-0.6.1.tgz",
+        "increments": [
+          {
+            "increment": "upstream-patch",
+            "patch": "https://raw.githubusercontent.com/RuyiRepo/npm-riscv64/main/packages/@opencode/pty/0.6.1/upstream/0001-riscv64-zig-target.patch",
+            "files": [
+              "packages/process-daemon/build.rs"
+            ],
+            "pr": "none"
+          }
+        ]
+      },
+      {
+        "name": "@parcel/watcher",
+        "version": "2.5.1",
+        "arch": [
+          "riscv64_glibc"
+        ],
+        "base": "https://registry.npmjs.org/@parcel/watcher/-/watcher-2.5.1.tgz",
+        "increments": []
       },
       {
         "name": "@swc/core",
@@ -126,6 +192,15 @@
         ]
       },
       {
+        "name": "bun-pty",
+        "version": "0.4.11",
+        "arch": [
+          "riscv64_glibc"
+        ],
+        "base": "https://registry.npmjs.org/bun-pty/-/bun-pty-0.4.11.tgz",
+        "increments": []
+      },
+      {
         "name": "lightningcss",
         "version": "1.33.0",
         "arch": [
@@ -190,6 +265,16 @@
             "pr": "none"
           }
         ]
+      },
+      {
+        "name": "ripgrep-linux-riscv64",
+        "version": "16.0.0",
+        "arch": [
+          "riscv64_glibc",
+          "riscv64_musl"
+        ],
+        "base": "https://registry.npmjs.org/ripgrep-linux-riscv64/-/ripgrep-linux-riscv64-16.0.0.tgz",
+        "increments": []
       },
       {
         "name": "rolldown",
