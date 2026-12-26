@@ -1,5 +1,5 @@
 {
-  "updated_at": "1798165850",
+  "updated_at": "1798252251",
   "supportedSoftware": {
     "riscv64": [
       {
@@ -1454,6 +1454,16 @@
         "platform": "manylinux_2_38_riscv64"
       },
       {
+        "name": "arm_pyart",
+        "version": [
+          "2.4.2"
+        ],
+        "abi": [
+          "cp314"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
         "name": "arraykit",
         "version": [
           "1.12.0"
@@ -1708,7 +1718,8 @@
         "version": [
           "0.0.9",
           "0.0.8",
-          "0.0.10"
+          "0.0.10",
+          "0.0.11"
         ],
         "abi": [
           "abi3"
@@ -3374,7 +3385,8 @@
       {
         "name": "cedarpy",
         "version": [
-          "4.12.1"
+          "4.12.1",
+          "4.12.3"
         ],
         "abi": [
           "cp311",
@@ -4077,7 +4089,8 @@
           "4.4.3",
           "4.4.4",
           "4.4.5",
-          "3.31.4"
+          "3.31.4",
+          "4.5.1"
         ],
         "abi": [
           "none"
@@ -4602,6 +4615,18 @@
         "abi": [
           "cp312",
           "cp313",
+          "cp314"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
+        "name": "cramjam",
+        "version": [
+          "2.15.1"
+        ],
+        "abi": [
+          "cp311",
+          "cp312",
           "cp314"
         ],
         "platform": "manylinux_2_38_riscv64"
@@ -5553,7 +5578,8 @@
           "1.8.12+0.g0d87f42.dirty",
           "1.8.9+0.g4b064eb.dirty",
           "1.8.8",
-          "2.0.0a1"
+          "2.0.0a1",
+          "2.0.0a2"
         ],
         "abi": [
           "cp310",
@@ -5796,7 +5822,8 @@
         "version": [
           "0.16.1",
           "0.17.0",
-          "0.18.0"
+          "0.18.0",
+          "0.18.1"
         ],
         "abi": [
           "abi3"
@@ -5821,6 +5848,19 @@
           "1.3.1"
         ],
         "abi": [
+          "cp314"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
+        "name": "djc_core",
+        "version": [
+          "1.4.0"
+        ],
+        "abi": [
+          "cp311",
+          "cp312",
+          "cp313",
           "cp314"
         ],
         "platform": "manylinux_2_38_riscv64"
@@ -7424,6 +7464,19 @@
         "platform": "manylinux_2_38_riscv64"
       },
       {
+        "name": "fastsimdjson",
+        "version": [
+          "2.4.0"
+        ],
+        "abi": [
+          "cp310",
+          "cp311",
+          "cp313",
+          "cp314"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
         "name": "fasttext_numpy2",
         "version": [
           "0.10.4"
@@ -7818,7 +7871,8 @@
       {
         "name": "flyshell",
         "version": [
-          "1.9.0"
+          "1.9.0",
+          "1.9.1"
         ],
         "abi": [
           "cp311",
@@ -9707,7 +9761,8 @@
       {
         "name": "imgsize",
         "version": [
-          "4.0.1"
+          "4.0.1",
+          "4.1.0"
         ],
         "abi": [
           "cp311",
@@ -10681,7 +10736,9 @@
       {
         "name": "kcl_rs",
         "version": [
-          "0.1.4"
+          "0.1.4",
+          "0.1.2",
+          "0.1.3"
         ],
         "abi": [
           "abi3"
@@ -10742,7 +10799,8 @@
         "name": "kfnetlist",
         "version": [
           "0.2.0",
-          "0.2.1"
+          "0.2.1",
+          "0.2.2"
         ],
         "abi": [
           "abi3"
@@ -10920,6 +10978,42 @@
           "cp311",
           "cp312",
           "cp313"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
+        "name": "lazrs",
+        "version": [
+          "0.8.1"
+        ],
+        "abi": [
+          "cp311",
+          "cp312",
+          "cp313",
+          "cp314"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
+        "name": "lazrs",
+        "version": [
+          "0.9.0"
+        ],
+        "abi": [
+          "cp311",
+          "cp312",
+          "cp314"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
+        "name": "lazrs",
+        "version": [
+          "0.8.2"
+        ],
+        "abi": [
+          "cp312",
+          "cp314"
         ],
         "platform": "manylinux_2_38_riscv64"
       },
@@ -11247,6 +11341,19 @@
         "name": "libipld",
         "version": [
           "4.0.0"
+        ],
+        "abi": [
+          "cp311",
+          "cp313",
+          "cp314"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
+        "name": "libmav",
+        "version": [
+          "0.1.0",
+          "0.1.1"
         ],
         "abi": [
           "cp311",
@@ -11921,6 +12028,20 @@
         "platform": "manylinux_2_38_riscv64"
       },
       {
+        "name": "manifold3d",
+        "version": [
+          "4.0.0"
+        ],
+        "abi": [
+          "cp310",
+          "cp311",
+          "cp312",
+          "cp313",
+          "cp314"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
         "name": "mapbox_earcut",
         "version": [
           "1.0.3",
@@ -12069,6 +12190,44 @@
         "platform": "manylinux_2_38_riscv64"
       },
       {
+        "name": "materialyoucolor",
+        "version": [
+          "3.1.0"
+        ],
+        "abi": [
+          "cp310",
+          "cp311",
+          "cp312",
+          "cp313",
+          "cp314"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
+        "name": "materialyoucolor",
+        "version": [
+          "3.1.1"
+        ],
+        "abi": [
+          "cp311",
+          "cp312"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
+        "name": "materialyoucolor",
+        "version": [
+          "3.1.2"
+        ],
+        "abi": [
+          "cp311",
+          "cp312",
+          "cp313",
+          "cp314"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
         "name": "matplotlib",
         "version": [
           "3.10.8",
@@ -12153,6 +12312,18 @@
         "platform": "manylinux_2_38_riscv64"
       },
       {
+        "name": "maturin",
+        "version": [
+          "1.17.1"
+        ],
+        "abi": [
+          "cp311",
+          "cp313",
+          "cp314"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
         "name": "maxminddb",
         "version": [
           "3.1.1",
@@ -12210,7 +12381,8 @@
         "name": "megatron_core",
         "version": [
           "0.21.0+87c00e7",
-          "0.20.0+7c29cae"
+          "0.20.0+7c29cae",
+          "0.21.0+2dd9726"
         ],
         "abi": [
           "cp313"
@@ -12319,6 +12491,16 @@
         ],
         "abi": [
           "none"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
+        "name": "metafile_render",
+        "version": [
+          "0.4.2"
+        ],
+        "abi": [
+          "abi3"
         ],
         "platform": "manylinux_2_38_riscv64"
       },
@@ -12790,6 +12972,17 @@
         "abi": [
           "cp312",
           "cp314"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
+        "name": "momwire",
+        "version": [
+          "0.110.0"
+        ],
+        "abi": [
+          "cp311",
+          "cp313"
         ],
         "platform": "manylinux_2_38_riscv64"
       },
@@ -13749,7 +13942,8 @@
           "0.16.3",
           "0.16.2",
           "0.16.5",
-          "0.17.1"
+          "0.17.1",
+          "0.18.0"
         ],
         "abi": [
           "cp312",
@@ -14085,6 +14279,18 @@
         ],
         "abi": [
           "cp312",
+          "cp313",
+          "cp314"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
+        "name": "ochreml",
+        "version": [
+          "1.0.1a6"
+        ],
+        "abi": [
+          "cp311",
           "cp313",
           "cp314"
         ],
@@ -15815,7 +16021,8 @@
           "2.0.0",
           "1.3.0",
           "2.0.1",
-          "2.0.2"
+          "2.0.2",
+          "2.0.3"
         ],
         "abi": [
           "abi3"
@@ -19478,7 +19685,8 @@
         "name": "python_lcms2",
         "version": [
           "0.10.0",
-          "0.9.1"
+          "0.9.1",
+          "0.11.0"
         ],
         "abi": [
           "cp311",
@@ -19835,7 +20043,8 @@
           "0.5.2",
           "0.5.4",
           "0.5.3",
-          "0.6.0"
+          "0.6.0",
+          "0.2.2"
         ],
         "abi": [
           "abi3"
@@ -21139,7 +21348,8 @@
           "0.4.2",
           "0.4.0",
           "0.4.1",
-          "0.4.3"
+          "0.4.3",
+          "0.4.4"
         ],
         "abi": [
           "none"
@@ -21363,7 +21573,8 @@
           "0.46.3",
           "0.46.4",
           "0.46.8",
-          "0.46.13"
+          "0.46.13",
+          "0.47.0"
         ],
         "abi": [
           "abi3"
@@ -22932,7 +23143,8 @@
           "0.24.5b2611250204",
           "0.25.1rc2612171621",
           "0.25.1b2612180203",
-          "0.26.1b2612190203"
+          "0.26.1b2612190203",
+          "0.26.1rc2612221920"
         ],
         "abi": [
           "abi3"
@@ -23085,7 +23297,8 @@
         "version": [
           "0.5.0",
           "0.4.3",
-          "0.4.4"
+          "0.4.4",
+          "0.5.2"
         ],
         "abi": [
           "abi3"
@@ -23289,7 +23502,8 @@
           "0.3.34.0",
           "0.3.38.0",
           "0.3.36.0",
-          "0.3.37.0"
+          "0.3.37.0",
+          "0.3.39.1"
         ],
         "abi": [
           "cp310",
@@ -23670,7 +23884,8 @@
         "version": [
           "1.12.0",
           "1.11.4",
-          "1.12.1"
+          "1.12.1",
+          "1.12.6"
         ],
         "abi": [
           "none"
