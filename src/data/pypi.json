@@ -1,5 +1,5 @@
 {
-  "updated_at": "1798425052",
+  "updated_at": "1798511452",
   "supportedSoftware": {
     "riscv64": [
       {
@@ -12572,7 +12572,8 @@
           "0.10.1",
           "0.9.0",
           "0.10.0",
-          "0.11.0"
+          "0.11.0",
+          "0.12.0"
         ],
         "abi": [
           "abi3"
@@ -16832,6 +16833,42 @@
         ],
         "abi": [
           "abi3"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
+        "name": "py_rust_stemmers",
+        "version": [
+          "0.1.5"
+        ],
+        "abi": [
+          "cp311",
+          "cp312"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
+        "name": "py_rust_stemmers",
+        "version": [
+          "0.1.7"
+        ],
+        "abi": [
+          "cp311",
+          "cp312",
+          "cp313",
+          "cp314"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
+        "name": "py_rust_stemmers",
+        "version": [
+          "0.1.8"
+        ],
+        "abi": [
+          "cp311",
+          "cp313",
+          "cp314"
         ],
         "platform": "manylinux_2_38_riscv64"
       },
@@ -21784,7 +21821,8 @@
           "0.46.4",
           "0.46.8",
           "0.46.13",
-          "0.47.0"
+          "0.47.0",
+          "0.47.4"
         ],
         "abi": [
           "abi3"
@@ -23479,6 +23517,18 @@
         "platform": "manylinux_2_38_riscv64"
       },
       {
+        "name": "streaming_form_data",
+        "version": [
+          "2.2.0"
+        ],
+        "abi": [
+          "cp310",
+          "cp312",
+          "cp314"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
         "name": "stripy",
         "version": [
           "2.3.3"
@@ -24095,7 +24145,8 @@
           "1.12.0",
           "1.11.4",
           "1.12.1",
-          "1.12.6"
+          "1.12.6",
+          "1.12.10"
         ],
         "abi": [
           "none"
@@ -25408,6 +25459,20 @@
         ],
         "abi": [
           "abi3"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
+        "name": "vtk",
+        "version": [
+          "9.7.3",
+          "9.7.3.dev1"
+        ],
+        "abi": [
+          "cp310",
+          "cp312",
+          "cp313",
+          "cp314"
         ],
         "platform": "manylinux_2_38_riscv64"
       },
