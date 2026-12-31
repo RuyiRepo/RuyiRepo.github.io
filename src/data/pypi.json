@@ -1,5 +1,5 @@
 {
-  "updated_at": "1798597852",
+  "updated_at": "1798684254",
   "supportedSoftware": {
     "riscv64": [
       {
@@ -750,20 +750,8 @@
         "name": "aicspylibczi",
         "version": [
           "3.3.1",
+          "4.0.1",
           "4.0.0"
-        ],
-        "abi": [
-          "cp310",
-          "cp311",
-          "cp313",
-          "cp314"
-        ],
-        "platform": "manylinux_2_38_riscv64"
-      },
-      {
-        "name": "aicspylibczi",
-        "version": [
-          "4.0.1"
         ],
         "abi": [
           "cp310",
@@ -946,6 +934,18 @@
         ],
         "abi": [
           "abi3"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
+        "name": "aiotieba",
+        "version": [
+          "4.9.0",
+          "4.8.3",
+          "4.8.4"
+        ],
+        "abi": [
+          "cp311"
         ],
         "platform": "manylinux_2_38_riscv64"
       },
@@ -1351,6 +1351,42 @@
           "cp312",
           "cp313",
           "cp314"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
+        "name": "apsw_sqlite3mc",
+        "version": [
+          "3.54.1.0"
+        ],
+        "abi": [
+          "cp311",
+          "cp312",
+          "cp313"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
+        "name": "apsw_sqlite3mc",
+        "version": [
+          "3.54.1.1"
+        ],
+        "abi": [
+          "cp311",
+          "cp312",
+          "cp313",
+          "cp314"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
+        "name": "apsw_sqlite3mc",
+        "version": [
+          "3.54.0.0"
+        ],
+        "abi": [
+          "cp310",
+          "cp313"
         ],
         "platform": "manylinux_2_38_riscv64"
       },
@@ -2173,6 +2209,16 @@
         "platform": "manylinux_2_38_riscv64"
       },
       {
+        "name": "batman_package",
+        "version": [
+          "2.5.2"
+        ],
+        "abi": [
+          "cp314"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
         "name": "bcrypt",
         "version": [
           "3.2.0",
@@ -2203,7 +2249,8 @@
       {
         "name": "bcrypt",
         "version": [
-          "5.0.0"
+          "5.0.0",
+          "5.1.0"
         ],
         "abi": [
           "cp311",
@@ -2227,12 +2274,24 @@
         "platform": "manylinux_2_38_riscv64"
       },
       {
-        "name": "bcrypt",
+        "name": "bed_reader",
         "version": [
-          "5.1.0"
+          "1.3.0b3"
+        ],
+        "abi": [
+          "cp312",
+          "cp313"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
+        "name": "bed_reader",
+        "version": [
+          "1.3.0b2"
         ],
         "abi": [
           "cp311",
+          "cp312",
           "cp313",
           "cp314"
         ],
@@ -2244,6 +2303,30 @@
           "0.1.7",
           "0.1.6",
           "0.1.8"
+        ],
+        "abi": [
+          "cp311",
+          "cp312",
+          "cp313",
+          "cp314"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
+        "name": "best_driver",
+        "version": [
+          "0.5.9"
+        ],
+        "abi": [
+          "cp311",
+          "cp314"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
+        "name": "best_driver",
+        "version": [
+          "0.5.8"
         ],
         "abi": [
           "cp311",
@@ -2696,6 +2779,20 @@
         "platform": "manylinux_2_38_riscv64"
       },
       {
+        "name": "bmdwire",
+        "version": [
+          "1.15.0"
+        ],
+        "abi": [
+          "cp310",
+          "cp311",
+          "cp312",
+          "cp313",
+          "cp314"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
         "name": "boost_histogram",
         "version": [
           "1.8.0",
@@ -2753,7 +2850,8 @@
           "1.0.6",
           "0.6.0",
           "1.0.4",
-          "0.5.2"
+          "0.5.2",
+          "1.2.1"
         ],
         "abi": [
           "cp310",
@@ -2767,8 +2865,7 @@
       {
         "name": "brotli",
         "version": [
-          "1.2.0",
-          "1.2.1"
+          "1.2.0"
         ],
         "abi": [
           "cp311",
@@ -4190,7 +4287,8 @@
       {
         "name": "common_expression_language",
         "version": [
-          "0.10.0"
+          "0.10.0",
+          "0.11.0"
         ],
         "abi": [
           "cp312",
@@ -4890,7 +4988,8 @@
           "0.25.0",
           "0.28.0",
           "1.0.1",
-          "1.0.2"
+          "1.0.2",
+          "1.0.3"
         ],
         "abi": [
           "abi3"
@@ -5087,6 +5186,19 @@
         "platform": "manylinux_2_38_riscv64"
       },
       {
+        "name": "cydifflib",
+        "version": [
+          "2.0.0"
+        ],
+        "abi": [
+          "cp311",
+          "cp312",
+          "cp313",
+          "cp314"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
         "name": "cyksuid",
         "version": [
           "2.1.0"
@@ -5117,6 +5229,18 @@
           "cp310",
           "cp311",
           "cp312",
+          "cp313",
+          "cp314"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
+        "name": "cyksuid",
+        "version": [
+          "2.2.1"
+        ],
+        "abi": [
+          "cp311",
           "cp313",
           "cp314"
         ],
@@ -19884,7 +20008,8 @@
         "version": [
           "0.8.3",
           "0.9.0",
-          "0.10.0"
+          "0.10.0",
+          "0.12.0"
         ],
         "abi": [
           "cp311",
@@ -21317,6 +21442,16 @@
         "platform": "manylinux_2_38_riscv64"
       },
       {
+        "name": "rhino3dm",
+        "version": [
+          "9.2.0b2"
+        ],
+        "abi": [
+          "abi3"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
         "name": "rignore",
         "version": [
           "0.7.6",
@@ -21927,6 +22062,17 @@
         "platform": "manylinux_2_38_riscv64"
       },
       {
+        "name": "samplerate",
+        "version": [
+          "0.2.4"
+        ],
+        "abi": [
+          "cp312",
+          "cp313"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
         "name": "sase_core_rs",
         "version": [
           "0.46.2",
@@ -22235,6 +22381,46 @@
           "cp311",
           "cp312",
           "cp313"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
+        "name": "scout_apm",
+        "version": [
+          "4.1.0"
+        ],
+        "abi": [
+          "cp310",
+          "cp311",
+          "cp312",
+          "cp313"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
+        "name": "scout_apm",
+        "version": [
+          "4.2.0"
+        ],
+        "abi": [
+          "cp310",
+          "cp311",
+          "cp312",
+          "cp313",
+          "cp314"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
+        "name": "scout_apm",
+        "version": [
+          "4.2.1"
+        ],
+        "abi": [
+          "cp310",
+          "cp312",
+          "cp313",
+          "cp314"
         ],
         "platform": "manylinux_2_38_riscv64"
       },
@@ -24688,7 +24874,8 @@
           "1.25.0",
           "1.25.2",
           "1.28.0",
-          "2.2.0"
+          "2.2.0",
+          "2.3.0"
         ],
         "abi": [
           "abi3"
@@ -24813,7 +25000,8 @@
         "version": [
           "0.7.4",
           "0.7.2",
-          "0.7.3"
+          "0.7.3",
+          "0.7.6"
         ],
         "abi": [
           "abi3"
