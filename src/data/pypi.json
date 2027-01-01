@@ -1,14 +1,27 @@
 {
-  "updated_at": "1798684254",
+  "updated_at": "1798770653",
   "supportedSoftware": {
     "riscv64": [
       {
         "name": "Brotli",
         "version": [
-          "1.0.9",
+          "1.0.9"
+        ],
+        "abi": [
+          "cp311",
+          "cp312",
+          "cp313",
+          "cp314"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
+        "name": "Brotli",
+        "version": [
           "1.1.0"
         ],
         "abi": [
+          "cp310",
           "cp311",
           "cp312",
           "cp313",
@@ -27,6 +40,17 @@
           "cp312",
           "cp313",
           "cp314"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
+        "name": "Cartopy",
+        "version": [
+          "0.24.1"
+        ],
+        "abi": [
+          "cp312",
+          "cp313"
         ],
         "platform": "manylinux_2_38_riscv64"
       },
@@ -2793,6 +2817,30 @@
         "platform": "manylinux_2_38_riscv64"
       },
       {
+        "name": "bmdwire",
+        "version": [
+          "1.14.7"
+        ],
+        "abi": [
+          "cp311",
+          "cp312",
+          "cp313"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
+        "name": "bmdwire",
+        "version": [
+          "1.14.8"
+        ],
+        "abi": [
+          "cp311",
+          "cp312",
+          "cp314"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
         "name": "boost_histogram",
         "version": [
           "1.8.0",
@@ -3174,6 +3222,29 @@
         "platform": "manylinux_2_38_riscv64"
       },
       {
+        "name": "caio",
+        "version": [
+          "0.13.0"
+        ],
+        "abi": [
+          "cp311",
+          "cp312",
+          "cp313"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
+        "name": "caio",
+        "version": [
+          "1.0.1"
+        ],
+        "abi": [
+          "cp311",
+          "cp314"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
         "name": "can_ada",
         "version": [
           "3.0.0"
@@ -3251,10 +3322,22 @@
         "version": [
           "0.25.0",
           "0.24.0",
-          "0.24.1",
+          "0.24.1"
+        ],
+        "abi": [
+          "cp312",
+          "cp313",
+          "cp314"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
+        "name": "cartopy",
+        "version": [
           "0.26.0"
         ],
         "abi": [
+          "cp311",
           "cp312",
           "cp313",
           "cp314"
@@ -3374,7 +3457,8 @@
         "version": [
           "14.47.0",
           "14.48.0",
-          "14.48.1"
+          "14.48.1",
+          "14.49.0"
         ],
         "abi": [
           "abi3"
@@ -3402,33 +3486,12 @@
       {
         "name": "cchardet",
         "version": [
-          "2.4.0"
-        ],
-        "abi": [
-          "cp311",
-          "cp312",
-          "cp313",
-          "cp314"
-        ],
-        "platform": "manylinux_2_38_riscv64"
-      },
-      {
-        "name": "cchardet",
-        "version": [
-          "2.4.1"
-        ],
-        "abi": [
-          "cp311",
-          "cp313"
-        ],
-        "platform": "manylinux_2_38_riscv64"
-      },
-      {
-        "name": "cchardet",
-        "version": [
+          "2.4.0",
+          "2.4.1",
           "2.5.0"
         ],
         "abi": [
+          "cp311",
           "cp312",
           "cp313",
           "cp314"
@@ -9763,7 +9826,8 @@
           "2.4.0",
           "2.4.2",
           "2.5.0",
-          "2.6.0"
+          "2.6.0",
+          "2.6.1"
         ],
         "abi": [
           "abi3"
@@ -11973,6 +12037,18 @@
           "0.2.0"
         ],
         "abi": [
+          "cp313",
+          "cp314"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
+        "name": "loudness",
+        "version": [
+          "0.3.0"
+        ],
+        "abi": [
+          "cp312",
           "cp313",
           "cp314"
         ],
@@ -22978,6 +23054,40 @@
           "cp311",
           "cp312",
           "cp313",
+          "cp314"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
+        "name": "simplepyble",
+        "version": [
+          "1.5.2.dev1"
+        ],
+        "abi": [
+          "cp313",
+          "cp314"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
+        "name": "simplepyble",
+        "version": [
+          "1.5.1.dev3"
+        ],
+        "abi": [
+          "cp311",
+          "cp312",
+          "cp313",
+          "cp314"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
+        "name": "simplepyble",
+        "version": [
+          "1.5.1"
+        ],
+        "abi": [
           "cp314"
         ],
         "platform": "manylinux_2_38_riscv64"
